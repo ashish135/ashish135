@@ -17,11 +17,11 @@ I build fast, accessible web apps and storefronts with **React, Next.js and Type
 
 ### Tech
 
-**Frontend:** React · Next.js · TypeScript · JavaScript · Redux Toolkit · Tailwind CSS · Storybook · GSAP
-**Backend:** Node.js · Express · PHP · Laravel · MongoDB · MySQL · PostgreSQL · REST · GraphQL
-**Platforms:** Shopify Plus · Liquid · Hydrogen · WordPress · WooCommerce · Webflow
-**DevOps:** Git · GitHub Actions · Docker · Kubernetes (learning) · AWS · Google Cloud · Netlify
-**AI & tools:** Generative AI · Claude Code · Codex · Cursor · VS Code · Figma
+- **Frontend:** React · Next.js · TypeScript · JavaScript · Redux Toolkit · Tailwind CSS · Storybook · GSAP 
+- **Backend:** Node.js · Express · PHP · Laravel · MongoDB · MySQL · PostgreSQL · REST · GraphQL 
+- **Platforms:** Shopify Plus · Liquid · Hydrogen · WordPress · WooCommerce · Webflow 
+- **DevOps:** Git · GitHub Actions · Docker · Kubernetes (learning) · AWS · Google Cloud · Netlify 
+- **AI & tools:** Generative AI · Claude Code · Codex · Cursor · VS Code · Figma
 
 ### Featured repos
 
