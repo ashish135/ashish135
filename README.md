@@ -7,7 +7,7 @@ I build fast, accessible web apps and storefronts with **React, Next.js and Type
 - 🧭 Led frontend teams of up to 6 and worked directly with clients from requirements to launch
 - ⚡ Focus on Core Web Vitals, accessibility (WCAG) and clean, reviewable code
 - 🏅 Shopify certified (Headless, Liquid, Fundamentals) · 3× Employee of the Month
-- 📍 Dehradun, India · open to remote roles
+- 📍 Dehradun, India · open to work
 
 ### Right now
 
